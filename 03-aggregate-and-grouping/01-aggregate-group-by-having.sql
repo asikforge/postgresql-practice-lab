@@ -38,3 +38,4 @@ SELECT SUM(quantity) AS total_qty,
 FROM orders
 WHERE order_date >= DATE '2023-06-01'
   AND order_date < DATE '2023-07-01';
+-- Done Aggregate funk
